@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "todo-cli"
+version = "0.1.0"
+description = "A simple CLI todo manager"
+authors = [{name = "Daniel Mondoloka"}]
+requires-python = ">=3.10"
+
+[project.scripts]
+todo = "todo_cli.app:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
