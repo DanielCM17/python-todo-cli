@@ -2,6 +2,7 @@ from .storage import load_state, save_state
 from .task_service import create_task, delete_task
 import json
 
+
 def main():
     VALID_COMMANDS = ["add", "view", "delete", "exit"]
     
@@ -14,8 +15,7 @@ def main():
     
     while True:
         print("Commands:", ", ".join(VALID_COMMANDS))
-        user_command = input(">>  ").lower()
-        
+        user_command = input(">>  ").lower()   
         if user_command == "exit":
             break
           
